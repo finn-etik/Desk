@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launch chrome only: the body colour, so there is no flash before Compose draws. -->
+    <style name="DeskLaunch" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/desk_body</item>
+    </style>
+
+    <!-- The monitor desktop: no system wallpaper behind it, no window animation. -->
+    <style name="DeskLaunch.Desktop">
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Field body (light) and DESK's accent. Night values in values-night/. -->
+    <color name="desk_body">#FFDADAD4</color>
+    <color name="desk_icon_body">#FFDADAD4</color>
+    <color name="desk_accent">#FF6F5BFF</color>
+</resources>
